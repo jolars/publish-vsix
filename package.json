@@ -23,7 +23,7 @@
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@vscode/vsce": "4.1.1",
-    "ovsx": "1.4.0"
+    "ovsx": "1.5.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.0",
