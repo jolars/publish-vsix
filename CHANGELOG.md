@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.3](https://github.com/jolars/publish-vsix/compare/v1.1.2...v1.1.3) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** update dependency ovsx to v1.5.1 (#48) ([`b4f2182`](https://github.com/jolars/publish-vsix/commit/b4f2182a9884ff154475fc178530babd0cdcf4d3))
+
 ## [1.1.2](https://github.com/jolars/publish-vsix/compare/v1.1.1...v1.1.2) (2026-12-12)
 
 ### Bug Fixes
